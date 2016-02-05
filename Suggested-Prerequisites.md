@@ -1,13 +1,13 @@
-1.	Basic Python or Java programming skills
+1. Basic Python or Java programming skills
 
-2.	Basic understanding of natural language processing. Recommended source: 
-* http://www.nltk.org/
-* http://nlp.stanford.edu/software/
-* https://opennlp.apache.org/
+2. Basic understanding of natural language processing. Recommended source: 
+    * http://www.nltk.org/
+    * http://nlp.stanford.edu/software/
+    * https://opennlp.apache.org/
 
 3.	Basic understanding of semantic-based ontology. Recommended source: 
-* https://www.w3.org/2001/sw/wiki/SPARQL
-* https://jena.apache.org/tutorials/sparql.html 
+    * https://www.w3.org/2001/sw/wiki/SPARQL
+    * https://jena.apache.org/tutorials/sparql.html 
 
 4.	Basic understanding of machine-learning techniques:
 * https://www.udacity.com/course/intro-to-machine-learning--ud120
