@@ -4,12 +4,12 @@ Cognitive computing is an exciting technology space. One of the key aspects of c
 
 ***
 
-Examples of Interactive Dialogue
+[Examples of Interactive Dialogue](https://github.com/ASU-QUB-Challenge/FAQ/wiki/Examples-of-Interactive-Dialogue)
 
-About this challenge
+[About this challenge](https://github.com/ASU-QUB-Challenge/FAQ/wiki/About-this-challenge)
 
-Rules
+[Rules](https://github.com/ASU-QUB-Challenge/FAQ/wiki/Rules)
 
-Judging Criteria
+[Judging Criteria](https://github.com/ASU-QUB-Challenge/FAQ/wiki/Judging-Criteria)
 
-Suggested Prerequisites
+[Suggested Prerequisites](https://github.com/ASU-QUB-Challenge/FAQ/wiki/Suggested-Prerequisites)
