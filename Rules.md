@@ -1,5 +1,3 @@
-# Rules
-
 * Participants may work individually, but we highly recommend working as a team. Team members should not be more than 4 people
 * The solution must use natural language processing capability
 * The solution must use ontology modeling capability
