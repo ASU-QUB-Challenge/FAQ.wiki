@@ -4,8 +4,8 @@ Cognitive computing is an exciting technology space. One of the key aspects of c
 
 ***
 
-Q1 - Can we assume the knowledge base articles will all be in a similar format?
-A1 - Yes.  They will follow a standard format based on the two examples, [Password Change](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB00206580) and [Email Account Unlock](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB0083060)
+* Q1 - Can we assume the knowledge base articles will all be in a similar format?
+* A1 - Yes.  They will follow a standard format based on the two examples, [Password Change](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB00206580) and [Email Account Unlock](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB0083060)
 
 ***
 
