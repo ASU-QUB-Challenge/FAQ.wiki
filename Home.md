@@ -5,7 +5,14 @@ Cognitive computing is an exciting technology space. One of the key aspects of c
 ***
 
 * Q1 - Can we assume the knowledge base articles will all be in a similar format?
-* A1 - Yes.  They will follow a standard format based on the two examples, [Address Change](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB00206580) and [Email Account Unlock](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB0083060)
+* A1 - Yes.  They will follow a standard format based on the two examples, [Address Change](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB00206580) and [Email Account Unlock](https://github.com/ASU-QUB-Challenge/FAQ/blob/master/KB0083060).  Also, assume the knowledge base articles will have up to 2 indentations (e.g. 1, 2.a, 2.b, 3., etc. and NOT 2.a.i., 2.a.ii.)
+
+* Q2 - Will the knowledge base article ask for specific input?
+* A2 - Yes! We may ask for account number, email address, phone number, etc.  You are NOT required to parse the response and determine it is an account number, email address, phone number, etc.  You can assume that when your chatbot asks for a specific input, you will get a properly-formatted response that answers that specific question.  For example:
+   * "What is your account number?"
+   * "1122334455"
+   * "What is your email address?"
+   * "test@test.com"
 
 ***
 
